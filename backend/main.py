@@ -25,6 +25,7 @@ load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 if not GROQ_API_KEY:
     raise RuntimeError("GROQ_API_KEY not found in .env")
+GROQ_MODEL = os.getenv("MODEL_NAME", "llama-3.1-8b-instant")
 
 # Use /tmp for writable cache in Spaces
 os.environ["HF_HOME"] = "/tmp/hf_cache"
@@ -60,7 +61,7 @@ contextualize_prompt = ChatPromptTemplate.from_messages([
 ])
 
 # Chat model
-llm = ChatGroq(api_key=GROQ_API_KEY, model="meta-llama/llama-4-scout-17b-16e-instruct")
+llm = ChatGroq(api_key=GROQ_API_KEY, model=GROQ_MODEL)
 
 # Session store
 store = {}
