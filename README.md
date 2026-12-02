@@ -39,7 +39,7 @@ A Retrieval-Augmented Generation (RAG) chat application that allows users to upl
 
 Set up your environment variables:
 - `GROQ_API_KEY`: Your OpenAI API key
-- `MODEL_NAME`: The Groq model to use (default: `llama-3.1-8b-instant`)
+- `MODEL_NAME`: The Groq model to use (default: `openai/gpt-oss-120b`)
 
 ## Usage
 

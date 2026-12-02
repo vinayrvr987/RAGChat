@@ -25,7 +25,7 @@ load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 if not GROQ_API_KEY:
     raise RuntimeError("GROQ_API_KEY not found in .env")
-GROQ_MODEL = os.getenv("MODEL_NAME", "llama-3.1-8b-instant")
+GROQ_MODEL = os.getenv("MODEL_NAME", "openai/gpt-oss-120b")
 
 # Use /tmp for writable cache in Spaces
 os.environ["HF_HOME"] = "/tmp/hf_cache"
