@@ -3,7 +3,7 @@ langchain_huggingface
 langchain-community
 langchain_chroma
 langchain_core
-langchain
+langchain-classic
 langchain-text-splitters
 fastapi[all]==0.111.0
 uvicorn==0.30.1
